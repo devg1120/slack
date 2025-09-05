@@ -1,0 +1,6 @@
+./components/chat/messages/ChatInput.vue:    import db from "../../../firebase";
+./components/chat/messages/ChatInput.vue:    import firebase from 'firebase';
+./components/chat/messages/ChatInput.vue:                        timestamp: firebase.firestore.FieldValue.serverTimestamp(),
+./components/sidebar/Sidebar.vue:    import db from "../../firebase";
+./components/login/Login.vue:    import {auth, provider} from "../../firebase";
+

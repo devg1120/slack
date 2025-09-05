@@ -1,0 +1,26 @@
+{
+  "name": "slack-clone",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host --port 3000",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@vitejs/plugin-vue": "^6.0.1",
+    "core-js": "^3.6.5",
+    "lodash": "^4.17.21",
+    "sqlite3": "^5.1.7",
+    "vue": "^2.7.14",
+    "vue-avatar": "^2.3.0",
+    "vue-md-icons": "^1.2.0",
+    "vue-router": "^3.4.3",
+    "vuex": "^3.5.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue2": "^2.3.3",
+    "vite": "^7.1.2"
+  }
+}

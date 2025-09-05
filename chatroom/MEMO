@@ -1,0 +1,8 @@
+
+github.com/akiraYZH/chatroom
+
+
+front-end: npm run dev
+back-end: npm run server-dev
+visite: localhost:8080
+

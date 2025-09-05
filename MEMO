@@ -1,0 +1,48 @@
+# chotto/                     OK   GUI GOOD
+   vue3
+   gui  good
+   rtch text
+  
+#chartroom                     OK
+ vue3 
+ server + client
+
+ front-end: npm run dev
+ back-end: npm run server-dev
+ visite: localhost:8080
+
+#Messaging-APP              OK   GUI VERYGOOD  *****
+https://github.com/huzgrx/Messaging-APP
+vue3
+
+#minimal-chat               OK GUI GOOD
+https://github.com/fingerthief/minimal-chat
+
+#naive-chat
+https://github.com/kinggq/naive-chat
+
+#messenger                  OK GUI VERY GOOD  ******************
+https://github.com/totaljs/messenger
+total.js
+server + client
+
+#private-chat-app
+https://github.com/YahyaAltintop/private-chat-app
+server + client
+vue3
+
+#chat-app         go/ws
+https://github.com/ysfada/chat-app
+
+server + client
+server
+   go /fiber     ws
+client 
+   vue3
+
+
+#slack-like-chat-vue3/           GOOD
+https://github.com/divamtech/slack-like-chat-vue3
+client
+vue3
+
